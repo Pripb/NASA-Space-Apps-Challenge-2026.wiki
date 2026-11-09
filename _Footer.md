@@ -1,1 +1,0 @@
-Fonte: Conteúdo gerado por IA
