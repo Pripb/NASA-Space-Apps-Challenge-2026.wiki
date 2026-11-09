@@ -16,9 +16,12 @@ Para ajudar a estruturar e documentar a jornada do utilizador/usuário de forma 
 Preenche os passos sequenciais que o utilizador faz para resolver o problema.
 
 | Passo / Etapa | O que o utilizador faz? (Ação) | O que o sistema mostra? (UX Screen) | Critério de Sucesso |
+
 | **1. Entrada** | Clica no link de pesquisa onde preenche variáveis de busca. | Tela simples campos e botão "Busca". | Pesquisa criada em < 5 segundos. |
-| **2. Criação** | Escreve a primeira tarefa no topo. | Campo de texto em destaque + botão . | Feedback visual de tarefa guardada. |
-| **3. Notificação**| Define um opções de vizualização. | Janela pop-up minimalista. | Confirmação por push-notification. |
+
+| **2. Criação** | Define campos de pesquisa e ações. | Campo de texto em destaque + botão . | Feedback visual de tarefa guardada. |
+
+| **3. Notificação**| Define opções de vizualização. | Janela pop-up minimalista. | Confirmação por push-notification. |
 
 ## 4. Notas de Design & Próximos Passos
 * Cores principais/vibe: [Ex: Minimalista, modo escuro]
