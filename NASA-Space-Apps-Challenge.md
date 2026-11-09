@@ -42,3 +42,5 @@ ________________________________________
 1.	Explique o uso dos dados: Os avaliadores da NASA querem ver exatamente como os dados deles foram úteis na sua solução. Deixe isso explícito na documentação e no vídeo. [[1](https://www.instagram.com/reel/DeAF9J4TVF_/?hl=en), [2](https://www.spaceappschallenge.org/resources/)]
 2.	O vídeo é metade do projeto: Muitos grupos gastam 47 horas programando e gravam o vídeo nos últimos 15 minutos pelo celular. O vídeo de 2-3 minutos dita a primeira impressão dos jurados globais. Dedique tempo a ele. [[1](https://www.quora.com/How-do-I-prepare-for-the-NASA-space-app-challenge-Do-I-need-to-know-coding)]
 3.	Gerencie o sono: Grupos que passam as 48 horas acordados invariavelmente destroem o código nas últimas horas por exaustão. Planeje turnos de descanso.
+
+Fonte: Conteúdo gerado por IA.
