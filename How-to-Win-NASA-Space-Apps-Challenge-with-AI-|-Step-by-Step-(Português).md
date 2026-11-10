@@ -1,3 +1,4 @@
+# INTRO:
 https://youtu.be/lGMjGt_nU0o?si=mrEWSonQihCK_h1E
 
 Este vídeo apresenta um guia prático para participar e vencer o **NASA Space Apps Challenge 2025** utilizando ferramentas de Inteligência Artificial para otimizar o fluxo de trabalho. Abaixo está o resumo passo a passo do processo:
