@@ -2,6 +2,27 @@ https://youtu.be/lGMjGt_nU0o?si=mrEWSonQihCK_h1E
 
 Este vídeo apresenta um guia prático para participar e vencer o **NASA Space Apps Challenge 2025** utilizando ferramentas de Inteligência Artificial para otimizar o fluxo de trabalho. Abaixo está o resumo passo a passo do processo:
 
+O canal @BrightMindNext fez este guia de 35 minutos, mostrando todo o processo para o NASA Space Apps Challenge 2025, usando ferramentas de IA para gerar ideias, planejar e construir um projeto pronto para a competição. Perfeito para quem participa de um hackathon pela primeira vez e para entusiastas de IA!
+
+TIMESTAMPS:
+[0:00](https://www.youtube.com/watch?v=lGMjGt_nU0o) - Introduction to NASA Space Apps Challenge
+[2:15](https://www.youtube.com/watch?v=lGMjGt_nU0o&t=135s&pp=0gcJCWMAwfN6Pr3D) - How to Choose the Right Challenge
+[8:30](https://www.youtube.com/watch?v=lGMjGt_nU0o&t=510s&pp=0gcJCWMAwfN6Pr3D) - AI Brainstorming with Gemini
+[15:45](https://www.youtube.com/watch?v=lGMjGt_nU0o&t=945s) - Building Your Hackathon Team
+[22:10](https://www.youtube.com/watch?v=lGMjGt_nU0o&t=1330s) - Task Planning & Project Management
+[28:20](https://www.youtube.com/watch?v=lGMjGt_nU0o&t=1700s&pp=0gcJCWMAwfN6Pr3D) - UI Development Strategy
+[32:45](https://www.youtube.com/watch?v=lGMjGt_nU0o&t=1965s) - Final Tips for Winning
+
+O QUE VOCÊ APRENDERÁ:
+✅ Estratégia de seleção de desafios para obter o máximo sucesso
+✅ Utilização de ferramentas de IA (Gemini) para ideação e planejamento
+✅ Formação de equipes para hackathons
+✅ Gerenciamento de tempo e priorização de tarefas
+✅ Abordagem de desenvolvimento de UI/UX
+
+
+Resumo do vídeo:
+
 1.  **Exploração e Seleção do Desafio** (2:15 - 3:51):
 
     *   Acesse o site oficial do *NASA Space Apps Challenge*.
