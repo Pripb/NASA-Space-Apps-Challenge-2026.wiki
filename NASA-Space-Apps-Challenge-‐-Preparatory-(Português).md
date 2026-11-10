@@ -1,15 +1,13 @@
-Welcome to the NASA-Space-Apps-Challenge-2026 wiki!
-
 Para se preparar com excelência para o [NASA Space Apps Challenge](https://www.google.com/search?kgmid=%2Fm%2F0131_m4_&q=NASA+Space+Apps+Challenge) e gerenciar um grupo de forma eficiente em um sprint de 48 horas, o segredo está em antecipar tudo o que não exige o cronômetro rodando e focar em entregas modulares (MVP). [[1](https://hackathonbrasil.com.br/nasa/), [2](https://www.quora.com/How-do-I-prepare-for-the-NASA-space-app-challenge-Do-I-need-to-know-coding)]
 Abaixo está o guia estratégico de preparação e a divisão de tarefas ideal para o bloco de 48 horas.
 ________________________________________
-🚀 1. A Melhor Forma de se Preparar (Antes do Hackathon)
+# 🚀 1. A Melhor Forma de se Preparar (Antes do Hackathon)
 * Monte um grupo multidisciplinar: Equipes ideais têm entre 4 e 5 membros. Não junte apenas programadores. Você precisará de alguém para Design/UX, alguém de Negócios/Storytelling (essencial para o vídeo final) e cientistas ou especialistas no tema (se houver). [[1](https://www.youtube.com/watch?v=FDys6qWaNNc), [2](https://www.youtube.com/watch?v=re2ROB2OOpY)]
 * Domine os dados da NASA com antecedência: O grande diferencial deste hackathon é o uso obrigatório de dados abertos de agências espaciais. Acesse os desafios assim que forem liberados e explore o [Portal de Dados da NASA](https://data.nasa.gov/) ou ferramentas específicas (como o AppEEARS para dados geoespaciais). Descobrir como extrair e limpar esses dados durante as 48 horas consome um tempo precioso. [[1](https://www.youtube.com/watch?v=VfEksBT0JBw&t=152), [2](https://www.instagram.com/reel/DeAF9J4TVF_/?hl=en), [3](https://hackathonbrasil.com.br/nasa/)]
 * Alinhe a stack tecnológica: Defina antes quais ferramentas e frameworks vão usar (ex: React, Python, Figma, GitHub, etc.). Crie os repositórios e quadros de tarefas (Trello/Notion) previamente. [[1](https://www.youtube.com/watch?v=hmKw7CQwNls), [2](https://www.youtube.com/watch?v=Js08rFuWGWI&t=3)]
 * Pratique o "Rapid Prototyping": Reúna o grupo dias antes para alinhar a comunicação e simular uma pequena sessão de brainstorming. [[1](https://www.quora.com/How-do-I-prepare-for-the-NASA-space-app-challenge-Do-I-need-to-know-coding)]
 ________________________________________
-⏱️ 2. Divisão de Tarefas nas 48 Horas (Cronograma do Sprint)
+# ⏱️ 2. Divisão de Tarefas nas 48 Horas (Cronograma do Sprint)
 Para sobreviver e vencer, divida as 48 horas em blocos lógicos com metas muito claras para cada perfil. [[1](https://www.quora.com/How-do-I-prepare-for-the-NASA-space-app-challenge-Do-I-need-to-know-coding)]
 [Horas 00-06] Ideação & Alinhamento ──> [Horas 06-18] MVP & Arquitetura ──> [Horas 18-36] Desenvolvimento ──> [Horas 36-48] Pitch & Ajustes
 Bloco 1: Horas 00 a 06 – Ideação e Escopo do MVP
@@ -38,7 +36,7 @@ Bloco 4: Horas 36 a 48 – Polimento, Vídeo e Entrega
 * * Devs: "Code Freeze" (parar de adicionar novas funções) nas últimas 6 horas. Foco exclusivo em corrigir bugs críticos.
 * * Designer + Negócios: Finalização do vídeo explicativo, preenchimento impecável da página do projeto no portal da NASA Space Apps e redação do README do GitHub. [[1](https://www.spaceappschallenge.org/resources/), [2](https://www.quora.com/How-do-I-prepare-for-the-NASA-space-app-challenge-Do-I-need-to-know-coding), [3](https://www.youtube.com/watch?v=Js08rFuWGWI&t=3)]
 ________________________________________
-💡 Três Conselhos de Ouro dos Juízes
+# 💡 Três Conselhos de Ouro dos Juízes
 1.	Explique o uso dos dados: Os avaliadores da NASA querem ver exatamente como os dados deles foram úteis na sua solução. Deixe isso explícito na documentação e no vídeo. [[1](https://www.instagram.com/reel/DeAF9J4TVF_/?hl=en), [2](https://www.spaceappschallenge.org/resources/)]
 2.	O vídeo é metade do projeto: Muitos grupos gastam 47 horas programando e gravam o vídeo nos últimos 15 minutos pelo celular. O vídeo de 2-3 minutos dita a primeira impressão dos jurados globais. Dedique tempo a ele. [[1](https://www.quora.com/How-do-I-prepare-for-the-NASA-space-app-challenge-Do-I-need-to-know-coding)]
 3.	Gerencie o sono: Grupos que passam as 48 horas acordados invariavelmente destroem o código nas últimas horas por exaustão. Planeje turnos de descanso.
